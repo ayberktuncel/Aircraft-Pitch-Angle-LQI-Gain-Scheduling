@@ -1,11 +1,11 @@
 <div align="center">
-  <h3>🇬🇧 English | 🇹🇷 Türkçe</h3>
-  <p>You can switch between languages by clicking the links above.</p>
-  <p>Yukarıdaki bağlantılara tıklayarak diller arasında geçiş yapabilirsiniz.</p>
+  <a href="#english">🇬🇧 English</a> | <a href="#türkçe">🇹🇷 Türkçe</a>
 </div>
 
 <div align="center">
-  <a href="#english">🇬🇧 English</a> | <a href="#türkçe">🇹🇷 Türkçe</a>
+  <h3>🇬🇧 English | 🇹🇷 Türkçe</h3>
+  <p>You can switch between languages by clicking the links above.</p>
+  <p>Yukarıdaki bağlantılara tıklayarak diller arasında geçiş yapabilirsiniz.</p>
 </div>
 
 ---
@@ -52,12 +52,10 @@ The supervisory logic that dictates the mode transitions. It monitors the absolu
 ### 4. Baseline Controllers (For Comparison)
 * **PIDF Controller:**
 ![PIDF Controller](Pictures/PIDF.png)
-* **PID Controller:**
-![PID Controller](Pictures/pid_controller.png)
 * **Static Normal Gain LQI:**
 ![Normal Gain LQI](Pictures/normal_schematic.png)
 * **Static Aggressive Gain LQI:**
-![Aggressive Gain LQI](Pictures/aggressive_gain_lqi_2.png)
+![Aggressive Gain LQI](Pictures/aggressive_gain_lqi.png)
 
 ### 5. Aircraft Plant Model & Disturbances
 * **State-Space Plant Model:** The internal dynamics of the aircraft pitch response.
@@ -117,12 +115,10 @@ Mod geçişlerini yöneten karar mekanizması. Mutlak hatayı |e| izler ve "chat
 ### 4. Kıyaslama İçin Tasarlanan Temel Kontrolcüler
 * **PIDF Kontrolcüsü:**
 ![PIDF Kontrolcüsü](Pictures/PIDF.png)
-* **PID Kontrolcüsü:**
-![PID Kontrolcüsü](Pictures/pid_controller.png)
 * **Statik Normal Kazançlı LQI:**
 ![Normal Kazanç LQI](Pictures/normal_schematic.png)
 * **Statik Agresif Kazançlı LQI:**
-![Agresif Kazanç LQI](Pictures/aggressive_gain_lqi_2.png)
+![Agresif Kazanç LQI](Pictures/aggressive_gain_lqi.png)
 
 ### 5. Uçak Fiziksel Modeli (Plant) ve Bozucular
 * **Durum-Uzayı (State-Space) Modeli:** Uçağın yunuslama tepkisinin iç dinamikleri.
