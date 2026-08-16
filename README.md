@@ -25,11 +25,11 @@ The success of the Gain Scheduling approach is heavily demonstrated through simu
 
 ### 1. Controller Comparison (Transient Response)
 A comparison between different control strategies (Aggressive LQI, Normal LQI, and standard PID). It demonstrates how the Aggressive mode reaches the reference pitch rapidly, while the Normal mode acts smoother but slower.
-![Controller Comparison Plot](pictures/ScopePrintToFigure.png)
+![Controller Comparison Plot](Pictures/ScopePrintToFigure.png)
 
 ### 2. Final Gain Scheduling Response (Robust & Bumpless)
 The ultimate output of the Gain Scheduling LQI architecture. Despite the mode transitions and external wind gust disturbances (introduced at t=5s), the system maintains a flawless, bumpless lock on the reference pitch with strictly zero steady-state error.
-![Final System Response](pictures/ScopePrintToFigurea.png)
+![Final System Response](Pictures/ScopePrintToFigurea.png)
 
 ## 🏗️ System Architecture & Block Diagrams
 
@@ -37,33 +37,33 @@ The project involves multiple control strategies tested on the same aircraft pla
 
 ### 1. Gain Scheduling Architecture (The Final Solution)
 The optimal solution utilizing a dynamic controller that adapts to the error signal via Stateflow.
-![Gain Scheduling Architecture](pictures/gain_scheduling_architecture.png)
+![Gain Scheduling Architecture](Pictures/gain_scheduling_architecture.png)
 
 ### 2. Stateflow Finite State Machine (FSM)
 The supervisory logic that dictates the mode transitions. It monitors the absolute error |e| and switches between Normal and Aggressive modes using hysteresis bands to prevent chattering.
-![Stateflow FSM](pictures/stateflow_fsm.png)
+![Stateflow FSM](Pictures/stateflow_fsm.png)
 
 ### 3. Controller Internals
 * **Dynamic LQI Controller:** Shows the dynamic matrix multiplication for $\overrightarrow{\mathrm{K}}_x$ and the stabilized $\mathrm{K}_i$ gain to ensure bumpless transfer.
-![LQI Dynamic Gain Internals](pictures/lqi_dynamic_gain_internals.png)
+![LQI Dynamic Gain Internals](Pictures/lqi_dynamic_gain_internals.png)
 * **Static LQI Controller (Aggressive/Normal Baseline):**
-![LQI Static Gain Internals](pictures/normal_and_agressive.png)
+![LQI Static Gain Internals](Pictures/normal_and_agressive.png)
 
 ### 4. Baseline Controllers (For Comparison)
 * **PIDF Controller:**
-![PIDF Controller](pictures/PIDF.png)
+![PIDF Controller](Pictures/PIDF.png)
 * **PID Controller:**
-![PID Controller](pictures/pid_controller.png)
+![PID Controller](Pictures/pid_controller.png)
 * **Static Normal Gain LQI:**
-![Normal Gain LQI](pictures/normal_schematic.png)
+![Normal Gain LQI](Pictures/normal_schematic.png)
 * **Static Aggressive Gain LQI:**
-![Aggressive Gain LQI](pictures/aggressive_gain_lqi_2.png)
+![Aggressive Gain LQI](Pictures/aggressive_gain_lqi_2.png)
 
 ### 5. Aircraft Plant Model & Disturbances
 * **State-Space Plant Model:** The internal dynamics of the aircraft pitch response.
-![Aircraft Plant State-Space](pictures/aircraft_plant_statespace.png)
+![Aircraft Plant State-Space](Pictures/aircraft_plant_statespace.png)
 * **Disturbance Rejection Parameters:** Configured to simulate severe wind gusts affecting the aircraft plant.
-![Disturbance Parameters](pictures/disturbance_parameters.png)
+![Disturbance Parameters](Pictures/disturbance_parameters.png)
 
 ## 🛠️ Problem Solving Highlights
 * **Eliminating Chattering:** Implemented hysteresis bands and rate limiters on the error signal before feeding it to the Stateflow logic.
@@ -90,11 +90,11 @@ Kazanç Zamanlaması yaklaşımının başarısı, statik kontrolcülerle kıyas
 
 ### 1. Kontrolcü Kıyaslaması (Geçici Hal Yanıtı)
 Agresif LQI, Normal LQI ve standart PID kontrolcülerin kıyaslaması. Agresif modun referans açıya ne kadar hızlı oturduğu, normal modun ise daha yavaş ama sarsıntısız çalıştığı görülmektedir.
-![Kontrolcü Kıyaslama Grafiği](pictures/ScopePrintToFigure.png)
+![Kontrolcü Kıyaslama Grafiği](Pictures/ScopePrintToFigure.png)
 
 ### 2. Nihai Gain Scheduling Yanıtı (Pürüzsüz & Darbesiz Geçiş)
 Kazanç zamanlamalı (Gain Scheduling) LQI mimarisinin nihai çıktısı. Mod değişimlerine ve dışarıdan gelen şiddetli rüzgar bozucusuna (t=5s'de uygulanan) rağmen, sistem referans yunuslama açısına sıfır kalıcı hal hatasıyla pürüzsüz ve darbesiz (bumpless) şekilde kilitlenmektedir.
-![Nihai Sistem Yanıtı](pictures/ScopePrintToFigurea.png)
+![Nihai Sistem Yanıtı](Pictures/ScopePrintToFigurea.png)
 
 ## 🏗️ Sistem Mimarisi ve Blok Şemaları
 
@@ -102,33 +102,33 @@ Proje, aynı uçak fiziksel modeli (plant) üzerinde test edilen birden fazla ko
 
 ### 1. Kazanç Zamanlaması (Gain Scheduling) Mimarisi
 Stateflow üzerinden hata sinyaline uyum sağlayan dinamik kontrolcü yapısı (Nihai Çözüm).
-![Gain Scheduling Mimarisi](pictures/gain_scheduling_architecture.png)
+![Gain Scheduling Mimarisi](Pictures/gain_scheduling_architecture.png)
 
 ### 2. Stateflow Sonlu Durum Makinesi (FSM)
 Mod geçişlerini yöneten karar mekanizması. Mutlak hatayı |e| izler ve "chattering" (çırpınma) problemini önlemek için histerezis bantları kullanarak modlar arası geçiş yapar.
-![Stateflow FSM](pictures/stateflow_fsm.png)
+![Stateflow FSM](Pictures/stateflow_fsm.png)
 
 ### 3. Kontrolcü İç Yapıları
 * **Dinamik LQI Kontrolcüsü:** Darbesiz geçiş (bumpless transfer) sağlamak için sabitlenen $\mathrm{K}_i$ kazancını ve $\overrightarrow{\mathrm{K}}_x$ için dinamik matris çarpımını gösterir.
-![LQI Dinamik Kazanç İç Yapısı](pictures/lqi_dynamic_gain_internals.png)
+![LQI Dinamik Kazanç İç Yapısı](Pictures/lqi_dynamic_gain_internals.png)
 * **Statik LQI Kontrolcüsü (Temel Model):**
-![LQI Statik Kazanç İç Yapısı](pictures/normal_and_agressive.png)
+![LQI Statik Kazanç İç Yapısı](Pictures/normal_and_agressive.png)
 
 ### 4. Kıyaslama İçin Tasarlanan Temel Kontrolcüler
 * **PIDF Kontrolcüsü:**
-![PIDF Kontrolcüsü](pictures/PIDF.png)
+![PIDF Kontrolcüsü](Pictures/PIDF.png)
 * **PID Kontrolcüsü:**
-![PID Kontrolcüsü](pictures/pid_controller.png)
+![PID Kontrolcüsü](Pictures/pid_controller.png)
 * **Statik Normal Kazançlı LQI:**
-![Normal Kazanç LQI](pictures/normal_schematic.png)
+![Normal Kazanç LQI](Pictures/normal_schematic.png)
 * **Statik Agresif Kazançlı LQI:**
-![Agresif Kazanç LQI](pictures/aggressive_gain_lqi_2.png)
+![Agresif Kazanç LQI](Pictures/aggressive_gain_lqi_2.png)
 
 ### 5. Uçak Fiziksel Modeli (Plant) ve Bozucular
 * **Durum-Uzayı (State-Space) Modeli:** Uçağın yunuslama tepkisinin iç dinamikleri.
-![Uçak Plant Durum Uzayı](pictures/aircraft_plant_statespace.png)
+![Uçak Plant Durum Uzayı](Pictures/aircraft_plant_statespace.png)
 * **Bozucu (Disturbance) Parametreleri:** Uçağı etkileyen şiddetli rüzgar darbelerini simüle etmek için kullanılan ayarlar.
-![Bozucu Parametreleri](pictures/disturbance_parameters.png)
+![Bozucu Parametreleri](Pictures/disturbance_parameters.png)
 
 ## 🛠️ Çözülen Temel Problemler
 * **Chattering (Çırpınma) Önleme:** Hata sinyali Stateflow'a girmeden önce histerezis bantları ve sinyal sınırlayıcılar (rate limiter) kullanılarak saniyede onlarca kez gerçekleşen mod değişimleri engellenmiştir.
